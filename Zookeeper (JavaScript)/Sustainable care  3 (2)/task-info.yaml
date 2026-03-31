@@ -1,0 +1,14 @@
+type: remote_edu
+custom_name: Sustainable care <3
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/225/stages/1131/implement#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Tue, 31 Mar 2026 10:48:21 UTC"
+record: -1

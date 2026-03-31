@@ -1,0 +1,15 @@
+type: remote_edu
+custom_name: Show me an animal!
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/225/stages/1129/implement#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Thu, 26 Mar 2026 10:02:32 UTC"
+record: 2

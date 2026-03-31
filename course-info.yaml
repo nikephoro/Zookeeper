@@ -1,0 +1,20 @@
+type: hyperskill
+title: Zookeeper (JavaScript)
+language: English
+summary: <p>This short code challenge can help the local zoo look after its denizens.
+  You will create a tool for monitoring animals and their status.</p>
+programming_language: JavaScript
+content:
+  - Zookeeper (JavaScript)
+  - Topics
+additional_files:
+  - name: .idea/inspectionProfiles/Project_Default.xml
+    visible: true
+  - name: .idea/inspectionProfiles/profiles_settings.xml
+    visible: true
+  - name: package.json
+    visible: true
+  - name: requirements.txt
+    visible: true
+mode: Study
+yaml_version: 5
